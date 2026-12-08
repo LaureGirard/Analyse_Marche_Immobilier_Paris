@@ -52,6 +52,22 @@ Le rapport Power BI permet de :
 - Comparer un bien avec son environnement immobilier.
 - Simuler une valeur immobilière indicative.
 
+## Aperçu du rapport Power BI
+
+### Pilotage de la performance et indicateurs clés
+
+![Vue globale](01-vue-globale.png)
+
+### Recommandations opérationnelles et scoring multicritère
+
+![Recommandations](05-recommandations.png)
+
+### Simulation et aide à la décision
+
+![Simulateur](07-simulateur.png)
+
+[Consulter le rapport Power BI complet (7 pages, PDF)](rapport-power-bi.pdf)
+
 ## Environnement technique
 
 - Python : Pandas, NumPy, GeoPandas, Matplotlib, Seaborn
