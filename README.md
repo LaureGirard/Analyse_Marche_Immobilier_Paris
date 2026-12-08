@@ -93,9 +93,11 @@ Les notebooks sont mis à disposition à des fins de consultation méthodologiqu
 
 ## Sources de données
 
-- Demandes de valeurs foncières (DVF)
-- Référentiels géographiques IRIS
-- Base Adresse Nationale (BAN)
+- [Demandes de valeurs foncières géolocalisées (DVF)](https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres-geolocalisees) : transactions immobilières, DGFiP.
+- [Contours IRIS, édition 2024](https://data.iledefrance.fr/explore/dataset/iris/) : référentiel géographique, IGN et Insee.
+- [Base Adresse Nationale (BAN)](https://adresse.data.gouv.fr/outils/telechargements) : référentiel d'adresses.
+
+L'analyse repose sur les données disponibles lors de la réalisation du projet en août 2026. Les sources étant régulièrement actualisées, les résultats peuvent différer avec des versions ultérieures.
 
 ## Limites méthodologiques
 
