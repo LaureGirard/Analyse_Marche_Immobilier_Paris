@@ -78,6 +78,19 @@ Le rapport Power BI permet de :
 - Modélisation en étoile
 - Analyse statistique et géospatiale
 
+## Notebooks Python
+
+La préparation des données s'articule autour de quatre notebooks complémentaires :
+
+| Notebook | Objectif |
+|---|---|
+| [01 - Audit des données](02_01_audit_donnees_dvf.ipynb) | Analyse exploratoire, identification des anomalies et diagnostic de la qualité des données |
+| [02 - Nettoyage des données](02_02_nettoyage_dvf.ipynb) | Reconstruction des transactions, traitement des valeurs manquantes et aberrantes, enrichissement et contrôles qualité |
+| [03 - Référentiel IRIS](02_03_fichier_reference_IRIS.ipynb) | Construction d'un référentiel géographique et de prix |
+| [04 - Référentiel adresses](02_04_fichier_reference_adresses.ipynb) | Jointures spatiales, résolution des anomalies et fiabilisation du référentiel d'adresses |
+
+Les notebooks sont mis à disposition à des fins de consultation méthodologique. Les données sources et les sorties d'exécution ne sont pas incluses.
+
 ## Sources de données
 
 - Demandes de valeurs foncières (DVF)
